@@ -6,7 +6,7 @@ Intern nettside der Nav-ansatte kan se hvor mye som er utbetalt i sykepenger per
 
 Brukeren velger et tidsrom og får en tabell med utbetalte summer per forsikringstype. Tabellen kan lastes ned som CSV.
 
-Alle i Nav kan logge inn med Azure AD. Adressen er [sp-forsikring-statistikk.intern.nav.no](https://sp-forsikring-statistikk.intern.nav.no) (dev: [sp-forsikring-statistikk.intern.dev.nav.no](https://sp-forsikring-statistikk.intern.dev.nav.no)).
+Alle i Nav kan logge inn med Azure AD. Adressen er [sp-forsikring-statistikk.ansatt.nav.no](https://sp-forsikring-statistikk.ansatt.nav.no) (dev: [sp-forsikring-statistikk.intern.dev.nav.no](https://sp-forsikring-statistikk.intern.dev.nav.no)).
 
 ## Integrasjoner
 

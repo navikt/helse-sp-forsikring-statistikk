@@ -1,2 +1,2 @@
-ingress: https://sp-forsikring-statistikk.intern.nav.no
+ingress: https://sp-forsikring-statistikk.ansatt.nav.no
 scope: api://prod-gcp.tbd.sp-forsikring/.default
